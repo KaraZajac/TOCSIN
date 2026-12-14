@@ -1,11 +1,11 @@
 ucdp_release: '26.1'
-downloaded: '2026-11-20T15:33:49Z'
-built: '2026-11-20T15:34:22Z'
+downloaded: '2026-12-14T16:30:55Z'
+built: '2026-12-14T16:31:30Z'
 annual_coverage_end: '2025-12-31'
-data_through: '2026-09-30'
+data_through: '2026-10-31'
 candidate_files:
 - GEDEvent_v26_01_26_09.csv
-- GEDEvent_v26_0_9.csv
+- GEDEvent_v26_0_10.csv
 candidate_months:
 - 2026-01
 - 2026-02
@@ -16,11 +16,12 @@ candidate_months:
 - 2026-07
 - 2026-08
 - 2026-09
+- 2026-10
 counts:
   ged_events: 417968
   ged_bad_dates: 0
-  candidate_events: 16633
-  candidate_unattributed: 3672
+  candidate_events: 19027
+  candidate_unattributed: 4371
   states: 225
   conflicts: 303
   dyads: 697
@@ -28,6 +29,6 @@ counts:
   onesided_actors: 378
   country_years: 12703
   dyad_years: 4642
-  country_months: 15790
-  dyad_months: 44484
+  country_months: 15838
+  dyad_months: 44624
   pair_years: 243609
