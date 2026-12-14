@@ -12,5 +12,11 @@
     "d3-geo": "^3.1.1",
     "topojson-client": "^3.1.0",
     "yaml": "^2.6.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
