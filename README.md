@@ -148,6 +148,10 @@ Admin-1 regionals) into `sources/acled/` — tempo signals for the future
 watchfloor, not resolution authorities (different ontology than UCDP; see
 docs/data-model.md).
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 *TOCSIN: the alarm bell rung when war approaches — from medieval French
 `toquassen`, "strike the bell." A watchfloor that rings when the record
 says risk is rising deserves the word coined for exactly that. (Developed
